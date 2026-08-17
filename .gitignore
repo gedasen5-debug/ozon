@@ -1,0 +1,9 @@
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+scraper_body.json
+scraper_import.json
+*.ps1
